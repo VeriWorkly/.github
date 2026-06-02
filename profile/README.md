@@ -36,7 +36,7 @@ VeriWorkly is a high-performance platform built to challenge the traditional Saa
 | Feature            | Status         | Description                                                      |
 | :----------------- | :------------- | :--------------------------------------------------------------- |
 | **Resume Builder** | ✅ Active      | High-impact, ATS-friendly layouts with real-time editing.        |
-| **Cover Letters**  | 🏗️ Development | Persuasive matched styling for a cohesive professional brand.    |
+| **Cover Letters**  | 🏗️ Active      | Persuasive matched styling for a cohesive professional brand.    |
 | **Formal Letters** | 🏗️ Development | Generate polished letters for recommendations, offers, etc.      |
 | **Invoices**       | 🏗️ Development | Create professional invoices with customizable templates.        |
 | **Portfolios**     | 🏗️ Development | Showcase your work with our privacy-first digital portals.       |
